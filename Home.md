@@ -19,9 +19,3 @@ Traditional education is time-consuming and limited by human cognitive capacity.
 
 ---
 
-> *"Decoding Life, One Algorithm at a Time."* — Mubashir Ali  
-[Visit codewithbismillah.online](https://codewithbismillah.online) for more cutting-edge bioinformatics & AI projects.
-
----
-
-*Let’s push the boundaries of knowledge transfer — together.*
