@@ -16,16 +16,6 @@ By leveraging cutting-edge brain-computer interfaces and simulation models, this
 ### Why DBKTI?  
 Traditional education is time-consuming and limited by human cognitive capacity. DBKTI proposes a breakthrough to accelerate learning, enabling rapid acquisition of complex skills and knowledge — all while maintaining ethical considerations and safety.
 
----
-
-### Explore the Wiki  
-Dive deep into sections like:  
-- 🧩 Abstract & Background  
-- 🔍 Methodology & Theoretical Workflow  
-- 🏗️ Proposed Framework & Architecture  
-- 📜 Conclusion & Future Directions  
-
-Each section is crafted to guide researchers, students, and tech enthusiasts through the fascinating world of neural knowledge uploading.
 
 ---
 
