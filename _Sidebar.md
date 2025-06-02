@@ -7,7 +7,7 @@
 
 ---
 
-- [🏠 Home](Direct-Brain-Knowledge-Transfer-Interface-(DBKTI)-A-New-Paradigm-for-Neural-Knowledge-Uploading)
+- [🏠 Home](Home)
 - [🧠 Abstract](Abstract)
 - [📚 Background](Background)
 - [📥 Introduction](Introduction)
