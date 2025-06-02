@@ -12,7 +12,7 @@
 - [📚 Background](Background)
 - [📥 Introduction](Introduction)
 - [🔑 Keywords](Keywords)
-- [🔬 Methodology: Theoretical Workflow](Methodology Theoretical-Workflow)
+- [🔬 Methodology: Theoretical Workflow](Methodology  Theoretical Workflow)
 - [🏗️ Proposed Framework: Architecture of DBKTI](Proposed-Framework-Architecture-of-DBKTI)
 - [🧾 Conclusion](Conclusion)
 
