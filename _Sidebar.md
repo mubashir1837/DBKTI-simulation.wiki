@@ -18,4 +18,4 @@
 
 ---
 
-> ✨ *"Direct Brain Knowledge Transfer Interface - Bridging Minds & Machines"*
+>  *"Direct Brain Knowledge Transfer Interface - Bridging Minds & Machines"*
