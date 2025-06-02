@@ -1,3 +1,4 @@
+# Proposed Framework: Architecture of DBKTI
 The Direct Brain Knowledge Transfer Interface (DBKTI) envisions a transformative system that facilitates the seamless transfer of knowledge directly into the human brain. This ambitious goal necessitates a sophisticated architecture that harmoniously integrates advancements in brain-computer interfaces (BCIs), neural decoding, and cognitive modeling.
 ## 1. Neural Data Acquisition Layer
 At the foundation of DBKTI lies the neural data acquisition layer, responsible for capturing high-fidelity brain signals. This layer employs both invasive and non-invasive techniques:
