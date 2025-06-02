@@ -1,1 +1,2 @@
+# _Keywords_
 DBKTI, Brain-Computer Interface, Mind Uploading, Neural Knowledge Transfer, Neurotechnology, Neural Encoding, Cognitive Enhancement, Direct Brain Interface, Neural Signal Processing, Artificial Intelligence, Neural Data Acquisition, Ethical Considerations, Human-Machine Interaction
