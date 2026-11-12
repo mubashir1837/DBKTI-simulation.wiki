@@ -5,7 +5,7 @@
 [![Author](https://img.shields.io/badge/Author-Mubashir%20Ali-blue)](https://github.com/mubashir1837)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0222--7585-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-0222-7585)
 [![Affiliation](https://img.shields.io/badge/🎓_UoPeople%20CS-purple)](https://uopeople.edu)
-[![Website](https://img.shields.io/badge/🌐_codewithbismillah.online-brightgreen)](https://codewithbismillah.com)
+[![Website](https://img.shields.io/badge/🌐_codewithbismillah.com-brightgreen)](https://codewithbismillah.com)
 [![License](https://img.shields.io/badge/License-CC--BY--NC%204.0-yellow.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
 >  *Direct Brain Knowledge Transfer Interface (DBKTI): Bridging Minds & Machines*  
